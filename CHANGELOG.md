@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Breaking:** The translation namespace is now `datlechin-scroll-buttons` instead of `datlechin-flarum-scroll-buttons`.
 - The buttons use the forum's primary button colors.
 - Scrolling to the top or bottom of a page other than a discussion is smooth again.
+- On right-to-left forums, the buttons are in the bottom left corner.
 
 ### Fixed
 

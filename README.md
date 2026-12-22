@@ -8,7 +8,7 @@ A [Flarum](https://flarum.org) extension. Adds buttons to scroll to the top and 
 
 ## Features
 
-- Scroll to top and scroll to bottom buttons in the bottom right corner, shown once the page is scrolled down.
+- Scroll to top and scroll to bottom buttons, shown once the page is scrolled down.
 - In a discussion, the buttons go to the first and last post, even when those posts are not loaded yet.
 - Each button can be turned off.
 
