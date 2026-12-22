@@ -16,7 +16,8 @@
   }
 
   @media @phone {
-    bottom: 70px;
+    // Stays above the tab bar of acpl/mobile-tab when it is installed.
+    bottom: calc(~"70px + var(--mobile-tab-height, 0px)");
     right: 8px;
   }
 }
