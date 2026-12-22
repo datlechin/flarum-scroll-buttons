@@ -32,9 +32,21 @@ export default class ScrollButtons extends Component {
 
     return (
       <div className={classList('ScrollButtons', { 'is-visible': this.visible })}>
-        {showTop && <Button className="Button Button--icon ScrollButtons-button" icon="fas fa-angles-up" onclick={() => this.scrollToTop()} />}
+        {showTop && (
+          <Button
+            className="Button Button--icon ScrollButtons-button"
+            icon="fas fa-angles-up"
+            aria-label={app.translator.trans('datlechin-scroll-buttons.forum.scroll_buttons.scroll_to_top_button', {}, true)}
+            onclick={() => this.scrollToTop()}
+          />
+        )}
         {showBottom && (
-          <Button className="Button Button--icon ScrollButtons-button" icon="fas fa-angles-down" onclick={() => this.scrollToBottom()} />
+          <Button
+            className="Button Button--icon ScrollButtons-button"
+            icon="fas fa-angles-down"
+            aria-label={app.translator.trans('datlechin-scroll-buttons.forum.scroll_buttons.scroll_to_bottom_button', {}, true)}
+            onclick={() => this.scrollToBottom()}
+          />
         )}
       </div>
     );

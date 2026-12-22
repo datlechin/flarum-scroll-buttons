@@ -13,3 +13,11 @@ datlechin-scroll-buttons:
       scroll_to_top_help: Shows a button that goes to the top of the page, or to the first post in a discussion.
       scroll_to_bottom_label: Scroll to bottom button
       scroll_to_bottom_help: Shows a button that goes to the bottom of the page, or to the last post in a discussion.
+
+  # Translations in this namespace are used by the forum user interface.
+  forum:
+
+    # These translations are used by the scroll buttons.
+    scroll_buttons:
+      scroll_to_top_button: Scroll to top
+      scroll_to_bottom_button: Scroll to bottom
