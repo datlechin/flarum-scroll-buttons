@@ -1,8 +1,11 @@
 .ScrollButtons {
   position: fixed;
   bottom: 60px;
-  right: 12px;
+  inset-inline-end: 12px;
   z-index: calc(~"var(--zindex-header) + 5");
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.2s, visibility 0.2s;
@@ -13,19 +16,12 @@
   }
 
   @media @phone {
-    bottom: 70px;
-    right: 8px;
+    // Stays above the tab bar of acpl/mobile-tab when it is installed.
+    bottom: calc(~"70px + var(--mobile-tab-height, 0px)");
+    inset-inline-end: 8px;
   }
 }
 
 .ScrollButtons-button {
-  display: block;
-  width: 36px;
-  height: 36px;
-  border-radius: var(--border-radius);
-  .Button--color(#fff, @secondary-color);
-
-  & + & {
-    margin-top: 4px;
-  }
+  .Button--color-auto('button-primary');
 }

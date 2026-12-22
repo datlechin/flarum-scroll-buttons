@@ -1,0 +1,7 @@
+includes:
+  - vendor/flarum/phpstan/extension.neon
+
+parameters:
+  level: 9
+  paths:
+    - extend.php
