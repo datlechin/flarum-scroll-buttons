@@ -1,6 +1,6 @@
 # Scroll Buttons
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-scroll-buttons.svg)](https://packagist.org/packages/datlechin/flarum-scroll-buttons) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-scroll-buttons.svg)](https://packagist.org/packages/datlechin/flarum-scroll-buttons)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-scroll-buttons.svg)](https://packagist.org/packages/datlechin/flarum-scroll-buttons) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-scroll-buttons.svg)](https://packagist.org/packages/datlechin/flarum-scroll-buttons) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 A [Flarum](https://flarum.org) extension. Adds buttons to scroll to the top and bottom of the page.
 
@@ -35,6 +35,10 @@ php flarum cache:clear
 | --- | --- | --- |
 | Scroll to top button | On | Shows the scroll to top button. |
 | Scroll to bottom button | On | Shows the scroll to bottom button. |
+
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
 
 ## Links
 
