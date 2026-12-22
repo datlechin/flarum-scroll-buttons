@@ -9,7 +9,7 @@
         "flarum-webpack-config": "^3.0.4",
         "prettier": "^3.9.6",
         "typescript": "^5.4.0",
-        "webpack": "5.105.0",
+        "webpack": "^5.105.0",
         "webpack-cli": "^5.1.4"
     },
     "scripts": {
